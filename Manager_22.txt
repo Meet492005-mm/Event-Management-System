@@ -1,0 +1,6 @@
+Manger_ID :22
+Manger_FirstName :vs
+Manger_LastName :sgs
+Manger_Password :vsss
+Manger_Email :sd@gmail.com
+Manger_PhoneNo :9104139886

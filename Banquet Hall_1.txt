@@ -1,0 +1,6 @@
+Banquet Hall_ID: 1
+Event_ID: 10
+Banquet Hall Name: Radhe
+Banquet Hall Location: Vadaj
+Capacity: 1500
+Price: 2500

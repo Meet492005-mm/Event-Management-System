@@ -1,0 +1,6 @@
+Customer_ID :21
+Customer_FirstName :Raj
+Customer_LastName :Anikat
+Customer_Password :RjAt
+Customer_Email :raj@gmail.com
+Customer_PhoneNo :9104139886

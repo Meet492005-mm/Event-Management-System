@@ -1,0 +1,6 @@
+Customer_ID :22
+Customer_FirstName :Mahi
+Customer_LastName :Shah
+Customer_Password :MiSh
+Customer_Email :mahi@gmail.com
+Customer_PhoneNo :9874563210

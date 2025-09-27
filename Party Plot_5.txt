@@ -1,0 +1,6 @@
+PartyPlot_ID: 5
+Event_ID: 9
+Party Plot Name: Radhe
+Party Plot Location: Sp
+Capacity: 1000
+Price: 2000
